@@ -1,6 +1,10 @@
 # Change Log
 This document contains release notes for the TrinityAudio iOS SDK
 
+## 3.7.x
+Released on Jan 04, 2027
+- Forward the new GPP US National (v3) opt-out field `MspaOptOut` to the player
+
 ## 3.6.x
 Released on Nov 20, 2026
 - A consent change made while the TTS or Pulse player runs (TCF v2 / GPP / US Privacy) now applies without recreating the player — playback continues

@@ -196,7 +196,7 @@ The auto-collected keys are:
   `IABTCF_PurposeLegitimateInterests`, `IABTCF_VendorConsents`, `IABTCF_VendorLegitimateInterests`
 - GPP ([in-app spec](https://github.com/InteractiveAdvertisingBureau/Global-Privacy-Platform/blob/main/Core/CMP%20API%20Specification.md#in-app-key-names)):
   `IABGPP_HDR_GppString`, `IABGPP_GppSID` and the applicable section's stored fields
-  (`SaleOptOut`, `SharingOptOut`, `TargetedAdvertisingOptOut`, `Gpc`)
+  (`SaleOptOut`, `SharingOptOut`, `TargetedAdvertisingOptOut`, `MspaOptOut`, `Gpc`)
 - US Privacy (legacy, deprecated): `IABUSPrivacy_String`
 
 Consent is read when the player is created and kept current while it runs: when the user changes
