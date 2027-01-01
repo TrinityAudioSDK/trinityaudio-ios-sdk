@@ -6467,14 +6467,14 @@
     {
       "filePath": "\/Users\/administrator\/build\/workspace\/trinity-sdk-ios-build\/iOS\/TrinityPlayer\/Trinity\/Internal\/Core\/Services\/Consent\/GPPConsent.swift",
       "kind": "Array",
-      "offset": 1168,
-      "length": 105,
-      "value": "[\"SaleOptOut\", \"SharingOptOut\", \"TargetedAdvertisingOptOut\", \"Gpc\"]"
+      "offset": 1257,
+      "length": 127,
+      "value": "[\"SaleOptOut\", \"SharingOptOut\", \"TargetedAdvertisingOptOut\", \"MspaOptOut\", \"Gpc\"]"
     },
     {
       "filePath": "\/Users\/administrator\/build\/workspace\/trinity-sdk-ios-build\/iOS\/TrinityPlayer\/Trinity\/Internal\/Core\/Services\/Consent\/GPPConsent.swift",
       "kind": "Dictionary",
-      "offset": 1607,
+      "offset": 1718,
       "length": 466,
       "value": "[(\"7\", \"usnat\"), (\"8\", \"usca\"), (\"9\", \"usva\"), (\"10\", \"usco\"), (\"11\", \"usut\"), (\"12\", \"usct\"), (\"13\", \"usfl\"), (\"14\", \"usmt\"), (\"15\", \"usor\"), (\"16\", \"ustx\"), (\"17\", \"usde\"), (\"18\", \"usia\"), (\"19\", \"usne\"), (\"20\", \"usnh\"), (\"21\", \"usnj\"), (\"22\", \"ustn\"), (\"23\", \"usmn\"), (\"24\", \"usmd\"), (\"25\", \"usin\"), (\"26\", \"usky\"), (\"27\", \"usri\")]"
     },
@@ -6868,7 +6868,7 @@
       "kind": "StringLiteral",
       "offset": 108,
       "length": 9,
-      "value": "\"3.5.136\""
+      "value": "\"3.7.137\""
     }
   ]
 }

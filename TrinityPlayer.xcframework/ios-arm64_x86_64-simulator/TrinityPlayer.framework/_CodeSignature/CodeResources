@@ -6,7 +6,7 @@
 	<dict>
 		<key>Headers/TrinityPlayer-Swift.h</key>
 		<data>
-		wZtRnbZIKJSP78L3dslk6Tkc3EI=
+		Rxd16+GLdtttO5MI2esEdhFhr4o=
 		</data>
 		<key>Headers/TrinityPlayer.h</key>
 		<data>
@@ -14,47 +14,47 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		1uExK25NNz03go/1DMLmP8ZQ1QU=
+		GbqI3bIi0r147HDYItQeg4FGbY0=
 		</data>
 		<key>Modules/TrinityPlayer.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		7IxEU8pIwHQsVqutCdLYmE0RTPE=
+		/r3blOlGPm5SJhjBTFScS5lg0YM=
 		</data>
 		<key>Modules/TrinityPlayer.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		8Nwm43RstK1G0XUSq7DqiBkWB68=
+		35XnaXRhH8DZfELabiB/AbRgeBs=
 		</data>
 		<key>Modules/TrinityPlayer.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		EQ2JqK5FgFxKurFUGp1P8byEkFQ=
+		wpFT3XwUpXhax6exWI63ANWncKQ=
 		</data>
 		<key>Modules/TrinityPlayer.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		8Nwm43RstK1G0XUSq7DqiBkWB68=
+		35XnaXRhH8DZfELabiB/AbRgeBs=
 		</data>
 		<key>Modules/TrinityPlayer.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		6yUloO4KhHk26+7YiZmyTbZua00=
+		x+eN8QE3Me/2Hnq+/JMqzdYS5hs=
 		</data>
 		<key>Modules/TrinityPlayer.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		7IxEU8pIwHQsVqutCdLYmE0RTPE=
+		/r3blOlGPm5SJhjBTFScS5lg0YM=
 		</data>
 		<key>Modules/TrinityPlayer.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		L1tYyw0fWDuEndmUNnIdhnqpEms=
+		GkT/BLgQ3Yzn+piTLfhEQELcblU=
 		</data>
 		<key>Modules/TrinityPlayer.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		/33GfdcVA1hzAf+0VKrqktz7OlI=
+		yo/f1fewm9VP8YWvnCBRPy/v7xQ=
 		</data>
 		<key>Modules/TrinityPlayer.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		L1tYyw0fWDuEndmUNnIdhnqpEms=
+		GkT/BLgQ3Yzn+piTLfhEQELcblU=
 		</data>
 		<key>Modules/TrinityPlayer.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		rbNDlBEnliemJz8Y8VZbME90Jbg=
+		X+VQCFLZwU/Q9FpLJXaKIS4NLlU=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -79,7 +79,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			gFL5oIthczow9Zu+FwF0WEjxYc3O9/bF9yZFASyx0Oo=
+			7wsu+5ykLWIvJFTbHq22aBJBAZTUlJXMHTQv2z5RhYY=
 			</data>
 		</dict>
 		<key>Headers/TrinityPlayer.h</key>
@@ -93,70 +93,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			a4VXSvEsmVn7SJy4s4lMEWZLrozPr/9//km6RTJt/Nk=
+			gLsCOHhpxzTg6BoaaZ+fZMR9RZUf4HA7KD5rN1raVHE=
 			</data>
 		</dict>
 		<key>Modules/TrinityPlayer.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			v9pgy4qNWPLpqdlcHuUTU1U2iwDlcAms5qzFEwIKYBE=
+			qnVaP0N+zcLa11ApjqY2X1eqNd7ALLRe7k5cxBhiByo=
 			</data>
 		</dict>
 		<key>Modules/TrinityPlayer.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			e0oHGTh09R9QRpINEX17sOnjHdLbkCnYTFO407L4tCg=
+			RHkdRiX/MpFNQdQkXtvoAjRmRSasEY1J4kkYa93fzv8=
 			</data>
 		</dict>
 		<key>Modules/TrinityPlayer.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			v9pgy4qNWPLpqdlcHuUTU1U2iwDlcAms5qzFEwIKYBE=
+			qnVaP0N+zcLa11ApjqY2X1eqNd7ALLRe7k5cxBhiByo=
 			</data>
 		</dict>
 		<key>Modules/TrinityPlayer.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			OqlaJ5JRdz3GfTt+nDmsXhBR4nommcz97N+1LjCSN1M=
+			c16oQY/l9GWtwTs7Vb+7WEZuJx6qlB4MJPXzalUcO1Q=
 			</data>
 		</dict>
 		<key>Modules/TrinityPlayer.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			a4VXSvEsmVn7SJy4s4lMEWZLrozPr/9//km6RTJt/Nk=
+			gLsCOHhpxzTg6BoaaZ+fZMR9RZUf4HA7KD5rN1raVHE=
 			</data>
 		</dict>
 		<key>Modules/TrinityPlayer.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			VYcKJfuBFr8Ze6gsD5ZvFNVWcCiZnJmSsJ1BXm8BPsU=
+			rGE3KQur2adBzd0JtRV7cEaHiQenRFOTojd54NFFTwU=
 			</data>
 		</dict>
 		<key>Modules/TrinityPlayer.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			b9Zrrys3xfljYcGya2okr7Q1WIDB45GChKuHgtsya6I=
+			ZAyM9r78S70DO0xyTRlD2RUDUfQkvL/yPtj/hkVCD1I=
 			</data>
 		</dict>
 		<key>Modules/TrinityPlayer.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			VYcKJfuBFr8Ze6gsD5ZvFNVWcCiZnJmSsJ1BXm8BPsU=
+			rGE3KQur2adBzd0JtRV7cEaHiQenRFOTojd54NFFTwU=
 			</data>
 		</dict>
 		<key>Modules/TrinityPlayer.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			jcNv/GqdcS6oKQlvgHgvW5486TkuwPqfLT+lHK7g/1U=
+			Yil+RTuf0bclFTkFEeK+5R6Zff7GTNX6k0Pfh3D5VGs=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
